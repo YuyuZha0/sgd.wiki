@@ -3,7 +3,7 @@ The goal of this project is to provide a smart implementation of gradient descen
 of the algorithm.
 Here is an example:
 `
- ImmutableList<LabeledPoint> samples = generateSamples(1000);
+        ImmutableList<LabeledPoint> samples = generateSamples(1000);
 
         GradientDescent gradientDescent = GradientDescent
                 .newGradientDescent()
