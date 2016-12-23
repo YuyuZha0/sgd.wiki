@@ -2,6 +2,7 @@ Welcome to the sgd wiki!
 The goal of this project is to provide a smart implementation of gradient descent with pure java,reserving the flexibility
 of the algorithm.
 Here is an example:
+
 `
         ImmutableList<LabeledPoint> samples = generateSamples(1000);
 
