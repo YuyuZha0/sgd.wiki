@@ -6,14 +6,13 @@ Here is an example:
 
         GradientDescent gradientDescent = GradientDescent
                 .newGradientDescent()
-                .learningRate(0.1)
-                .iterations(1000)
+                .iterations(500)
                 .batchSize(100)
                 .epsilon(0.01)
-                .learningRateUpdater(new ConstLearningRateUpdater())
-                .noiseUpdater(new ElasticNet(0.8))
+                .learningRateUpdater(new ConstLearningRateUpdater(0.01))
+                .noiseUpdater(new ConstNoiseUpdater())
                 .sampler(Sampler.RANDOM)
-                .hypothesis(Hypothesis.LINEAR)
+                .hypothesis(Hypothesis.LOGISTIC)
                 .build(samples);
 
         ResultModel model = gradientDescent.run();
