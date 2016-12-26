@@ -10,10 +10,10 @@ Here is an example:
                 .iterations(1000)
                 .batchSize(100)
                 .epsilon(0.01)
-                .learningRateUpdater(LearningRateUpdater.CONST)
-                .noiseUpdater(NoiseUpdater.ELASTIC_NET, 0.8)
+                .learningRateUpdater(new ConstLearningRateUpdater())
+                .noiseUpdater(new ElasticNet(0.8))
                 .sampler(Sampler.RANDOM)
-                .hypothesis(Hypothesis.LOGISTIC)
+                .hypothesis(Hypothesis.LINEAR)
                 .build(samples);
 
         ResultModel model = gradientDescent.run();
